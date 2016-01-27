@@ -41,6 +41,8 @@ The output will be an example grach (of the kth instance) of the polar coordnate
 
 ![](https://github.com/cauchyturing/Imaging-Time-Series-to-GAF-MTF-for-classifcation-using-Deep-Learning/blob/master/figure_1.png)
 ![](https://github.com/cauchyturing/Imaging-Time-Series-to-GAF-MTF-for-classifcation-using-Deep-Learning/blob/master/figure_2.png)
+![](https://github.com/cauchyturing/Imaging-Time-Series-to-GAF-MTF-for-classifcation-using-Deep-Learning/blob/master/figure_4.png)
+![](https://github.com/cauchyturing/Imaging-Time-Series-to-GAF-MTF-for-classifcation-using-Deep-Learning/blob/master/figure_3.png)
 If you find the script is helpful, you are highly appreciated if you can cite the above two papers.
 
 Any questions please contact Zhiguang Wang by guang813@gmail.com. Thanks!
