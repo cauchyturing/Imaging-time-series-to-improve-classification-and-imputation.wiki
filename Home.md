@@ -31,11 +31,20 @@ serie2MTF.py
 Encoding time series to MTF.  
 The parameters are:  
 
-datafiles = ['Coffee_ALL'] # Data fine name  
-trains = [28] # Number of training instances (because we assume training and test data are mixed in one file)  
-size = [64]  # PAA size  
-quantile = [16] # Quantile size  
-reduction_type = 'patch' # Reduce the image size using: full, patch, paa  
+# Data fine name
+datafiles = ['Coffee_ALL']
+
+# Number of training instances (because we assume training and test data are mixed in one file)     
+trains = [28]
+ 
+# PAA size 
+size = [64]   
+
+# Quantile size
+quantile = [16]   
+
+# Reduce the image size using: full, patch, paa
+reduction_type = 'patch'   
 
 The output will be an example grach (of the kth instance) of the polar coordnate images, generated GASF/GADF/MTF images and the pkl file.
 
