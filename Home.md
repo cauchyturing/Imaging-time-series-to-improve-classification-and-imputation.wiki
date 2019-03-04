@@ -35,16 +35,20 @@ The parameters are:
 
 datafiles = ['Coffee_ALL']
 
-# Number of training instances (because we assume training and test data are mixed in one file)     
+```Number of training instances (because we assume training and test data are mixed in one file) ```
+    
 trains = [28]
  
-# PAA size 
+```PAA size ```
+
 size = [64]   
 
-# Quantile size
+```Quantile size```
+
 quantile = [16]   
 
-# Reduce the image size using: full, patch, paa
+```Reduce the image size using: full, patch, paa```
+
 reduction_type = 'patch'   
 
 The output will be an example grach (of the kth instance) of the polar coordnate images, generated GASF/GADF/MTF images and the pkl file.
