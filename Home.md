@@ -31,7 +31,8 @@ serie2MTF.py
 Encoding time series to MTF.  
 The parameters are:  
 
-```Data fine name```
+```Data file name```
+
 datafiles = ['Coffee_ALL']
 
 # Number of training instances (because we assume training and test data are mixed in one file)     
